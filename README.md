@@ -10,7 +10,7 @@ Glory Grid is a streamlined tournament fixture generator that automates bracket 
 * **🎨 User-Friendly Interface:** Clean, modern, and simple setup for managing participants and match results.
 * **🚀 Fast Deployment:** Built for speed and reliability, hosted via Vercel.
 
---- 
+---  
  
 ## 🌐 Live Demo
 Experience the app in action here: [https://tournament-fixture-generator.vercel.app](https://tournament-fixture-generator.vercel.app)
